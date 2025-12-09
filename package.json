@@ -1,0 +1,18 @@
+{
+  "name": "secgen",
+  "version": "1.0.0",
+  "description": "보안 문자열 생성기 - API 키, 인증 토큰 등을 생성하는 CLI 도구",
+  "main": "src/cli.js",
+  "bin": {
+    "secgen": "./bin/secgen"
+  },
+  "scripts": {
+    "test": "node bin/secgen generate --length 16"
+  },
+  "keywords": ["cli", "security", "random", "token", "api-key"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "gluegun": "^5.2.2"
+  }
+}
